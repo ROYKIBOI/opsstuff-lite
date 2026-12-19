@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+# Keep Pro-only files out of public Lite commits if using a single local folder:
+# sql/02_rls_policies.sql
+# sql/03_ops_inspection_pack.sql
+# docs/CLI_CHECKS.md
